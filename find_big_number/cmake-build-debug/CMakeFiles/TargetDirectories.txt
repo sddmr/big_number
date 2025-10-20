@@ -1,0 +1,3 @@
+/Users/sdmr/Desktop/folders/find_big_number/cmake-build-debug/CMakeFiles/find_big_number.dir
+/Users/sdmr/Desktop/folders/find_big_number/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/sdmr/Desktop/folders/find_big_number/cmake-build-debug/CMakeFiles/rebuild_cache.dir
